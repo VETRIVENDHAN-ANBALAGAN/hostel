@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "host",
-    "slug": "host",
+    "name": "PMIST Hostel",
+    "slug": "pmist-hostel",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
